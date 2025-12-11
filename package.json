@@ -1,0 +1,13 @@
+{
+  "name": "med-data-validator",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "node src/app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "fastify": "^4.28.0"
+  }
+}
